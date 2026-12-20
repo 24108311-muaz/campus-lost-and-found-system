@@ -19,7 +19,7 @@ The current repository state contains **only the project proposal**. The impleme
 |---|---|---|---|---|
 | [Member 1] | [Reg. No.24108311] | [@username24108311-muaz] | `feature/database-design` | Database design and SQL schema |
 | [Member 2] | [Reg. No.24108319] | [@username24108319-bit] | `feature/final-queries` | Queries, views, indexing, normalization |
-| [Member 3] | [Reg. No.24108401] | [@username] | `feature/desktop-app` | Front-end application |
+| [Member 3] | [Reg. No.24108401] | [@username azzi4t4] | `feature/desktop-app` | Front-end application |
 | [Member 4] | [Reg. No.24108138] | [@username] | `feature/documentation` | Final report and presentations |
 
 **Designated merger:** [Name] (the only person who merges approved Pull Requests into `main`)
