@@ -29,7 +29,7 @@ The current repository state contains **only the project proposal**. The impleme
 | File | Description |
 |---|---|
 | `README.md` | This file |
-| `Project_Proposal_-_I_Campus_Lost_Found.docx` | Project proposal |
+| `[Final_Project_Report_Campus_Lost_Found.docx](https://github.com/user-attachments/files/36616539/Final_Project_Report_Campus_Lost_Found.docx)` | Project proposal |
 
 ## Planned structure (added through Pull Requests)
 
